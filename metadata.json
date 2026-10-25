@@ -1,0 +1,6 @@
+{
+  "name": "Museum Komponen Robotik — Limit Switch 3D",
+  "description": "Eksplorasi interaktif 3D Limit Switch (Microswitch) dengan mode X-Ray, animasi pegas snap-action C-NC-NO, materi edukasi ramah anak SD, serta ekspor JSON & model 3D GLB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
